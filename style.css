@@ -1,0 +1,110 @@
+body{
+    margin: 0;
+    font: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background: url('/picture/background1.jpeg') no-repeat center center/cover;
+
+}
+
+.login-page{
+    background: linear-gradient(rgba(255,255,255,0.6)), url('/picture/background.jpeg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    border-radius: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin-top: 100px;
+    width: 850px;
+    height: 500px;
+    max-width: 90%;
+
+}
+
+.side-container{
+    flex-direction: column;
+    margin-left: 4rem;
+}
+
+.login-page h1{
+    color: rgb(0, 0, 0);
+    font-size: 3rem;
+    margin-top: 0;
+}
+
+.side-container button{
+    color: #3a6ff7;
+    border: 1px solid #3a6ff7;
+}
+
+.side-container button:hover{
+    background-color: #3a6ff7;
+    color: white;
+}
+
+.login-container {
+    flex: 1;
+    padding: 40px;
+}
+
+.login-container h2{
+    font-size: 2rem;
+}
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.input-group label{
+    margin-bottom: 5px;
+}
+
+.input-group input{
+    display: flex;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+    width: 13rem;
+}
+
+button {
+  width: 15rem;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.submit-btn {
+  background-color: #3a6ff7;
+  color: white;
+}
+
+.submit-btn:hover{
+    background-color: white;
+    color:  #3a6ff7;
+    border: 1px solid #3a6ff7;
+}
+
+.create-acc {
+  background-color: white;
+  border: 1px solid #3a6ff7;
+  color: #3a6ff7;
+}
+
+.create-acc:hover{
+    background-color: #3a6ff7;
+    color: white;
+}
